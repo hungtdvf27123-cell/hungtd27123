@@ -17,4 +17,4 @@ Chrome Extension tự động đăng bài lên Facebook.
 Tuân thủ Điều khoản Dịch vụ Facebook. Sử dụng có trách nhiệm.
 
 ---
-**Phiên bản:** 1.0.0
+**Phiên bản:** 1.0
